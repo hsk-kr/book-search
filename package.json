@@ -1,0 +1,9 @@
+{
+  "name": "book",
+  "private": true,
+  "scripts": {
+    "dev:init": "docker compose run --rm --no-deps backend npm install && docker compose run --rm --no-deps frontend npm install && docker compose up --build",
+    "dev:up": "docker compose up",
+    "dev:down": "docker compose down"
+  }
+}
