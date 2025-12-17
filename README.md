@@ -18,7 +18,7 @@ The goal is not to finish everything, but to demonstrate clear thinking, debuggi
 
 ### 2. Authentication does not work correctly
 
-- Authenticated features do not behave correctly afterwards
+- Protected requests return **unauthorized** even after a successful login
 
 ---
 
@@ -41,7 +41,7 @@ The goal is not to finish everything, but to demonstrate clear thinking, debuggi
 
 ### 5. Unbookmark does not work correctly
 
-- Removing a bookmark does not behave as expected on search page
+- Removing a bookmark does not work as expected on the search page
 
 ---
 
